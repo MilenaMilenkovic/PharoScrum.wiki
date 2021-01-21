@@ -1,9 +1,5 @@
 # User interface
 
-----
-
-# Login page 
-
 ### User login 
 
 http://localhost:8080/PharoScrum
